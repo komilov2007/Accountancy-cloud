@@ -10,13 +10,11 @@ body {
   color: #111;
 }
 
-/* Container */
 .container {
   width: 80%;
   margin: 0 auto;
 }
 
-/* Header */
 .header {
   padding: 20px 0;
   background: #fff;
@@ -70,7 +68,6 @@ nav a {
   border-radius: 5px;
 }
 
-/* Hero Section */
 .hero {
   padding: 60px 0;
 }
@@ -108,7 +105,6 @@ nav a {
   width: 500px;
 }
 
-/* Stats Section */
 .stats {
   background: #fdf7f1;
   padding: 80px 0;
@@ -136,7 +132,6 @@ nav a {
   font-size: 15px;
 }
 
-/* Why Switch Section */
 .why-switch {
   padding: 80px 0;
   text-align: start;
@@ -177,7 +172,6 @@ nav a {
   color: #111;
 }
 
-/* Umumiy plan bo‘limi */
 .plans {
   padding: 100px 0;
   background-color: #f9fafc;
@@ -192,7 +186,6 @@ nav a {
   margin: 0 auto;
 }
 
-/* Sarlavha */
 .plans h2 {
   font-size: 2.5rem;
   color: #222;
@@ -200,7 +193,6 @@ nav a {
   font-weight: 700;
 }
 
-/* Kartalar joylashuvi */
 .plan-list {
   display: flex;
   justify-content: center;
@@ -209,7 +201,6 @@ nav a {
   gap: 30px;
 }
 
-/* Har bir karta */
 .plan {
   background-color: #fff;
   border-radius: 20px;
@@ -224,7 +215,6 @@ nav a {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
-/* Rasmlar */
 .plan img {
   width: 100%;
   max-width: 200px;
@@ -232,7 +222,6 @@ nav a {
   margin-bottom: 20px;
 }
 
-/* Kichik sarlavhalar */
 .plan h3 {
   font-size: 1.4rem;
   font-weight: 600;
@@ -240,13 +229,11 @@ nav a {
   margin-bottom: 10px;
 }
 
-/* Matn */
 .plan p {
   font-size: 0.95rem;
   color: #555;
   line-height: 1.6;
 }
-/* Trusted Companies Section */
 .trusted {
   padding: 80px 0;
   text-align: center;
@@ -271,7 +258,6 @@ nav a {
   opacity: 0.8;
 }
 
-/* AC Hub Section */
 .ac-hub {
   padding: 100px 0;
   display: flex;
@@ -313,7 +299,6 @@ nav a {
   width: 300px;
 }
 
-/* Ready Section */
 .ready {
   background: #aef3f2;
   padding: 80px 0;
@@ -351,7 +336,6 @@ nav a {
   height: 50px;
 }
 
-/* Footer */
 .footer {
   background: #1e1e2d;
   color: #fff;
