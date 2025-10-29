@@ -1,0 +1,399 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #111;
+}
+
+/* Container */
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  padding: 20px 0;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo span {
+  color: #888;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.login {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+.talk {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+  padding: 60px 0;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text {
+  width: 45%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.talk-btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+}
+
+.hero-image img {
+  width: 500px;
+}
+
+/* Stats Section */
+.stats {
+  background: #fdf7f1;
+  padding: 80px 0;
+  text-align: center;
+  display: flex;
+}
+.stats-content {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+.stats div h3 {
+  font-size: 57px;
+  color: #222;
+  font-weight: 700;
+}
+
+.stats-text {
+  width: 50%;
+  margin: 0px auto;
+}
+
+.stats-text p {
+  color: #555;
+  font-size: 15px;
+}
+
+/* Why Switch Section */
+.why-switch {
+  padding: 80px 0;
+  text-align: start;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.card {
+  width: 250px;
+}
+
+.card img {
+  width: 200px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #555;
+  font-size: 18px;
+}
+
+.discover-btn {
+  margin-top: 40px;
+  background: #ffeded;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 35px;
+  color: #111;
+}
+
+/* Umumiy plan bo‘limi */
+.plans {
+  padding: 100px 0;
+  background-color: #f9fafc;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  background-color: #ffeded;
+}
+
+.plans .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Sarlavha */
+.plans h2 {
+  font-size: 2.5rem;
+  color: #222;
+  margin-bottom: 60px;
+  font-weight: 700;
+}
+
+/* Kartalar joylashuvi */
+.plan-list {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Har bir karta */
+.plan {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px 30px;
+  width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Rasmlar */
+.plan img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Kichik sarlavhalar */
+.plan h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Matn */
+.plan p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+/* Trusted Companies Section */
+.trusted {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.trusted-content p {
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+.trusted-content {
+  display: flex;
+}
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.logos img {
+  height: 60px;
+  opacity: 0.8;
+}
+
+/* AC Hub Section */
+.ac-hub {
+  padding: 100px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ac-hub-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.ac-hub-content .text {
+  width: 40%;
+}
+
+.ac-hub-content .text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.ac-hub-content .text p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.view-btn {
+  background: #ffdce0;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.ac-hub-content .image img {
+  width: 300px;
+}
+
+/* Ready Section */
+.ready {
+  background: #aef3f2;
+  padding: 80px 0;
+  text-align: center;
+  width: 1150px;
+
+  margin-left: 195px;
+  border-radius: 10px;
+  margin-bottom: 100px;
+}
+
+.ready-content h2 {
+  font-size: 46px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.ready-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ready-content p {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 31px;
+}
+
+.get-started {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 40px;
+  width: 159px;
+  height: 50px;
+}
+
+/* Footer */
+.footer {
+  background: #1e1e2d;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.footer-col h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 6px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #bbb;
+}
+
+.acca-logo img {
+  height: 40px;
+}
